@@ -1,0 +1,16 @@
+# the result
+hello
+
+# object and fixing files
+*.o
+*.out
+*.dSYM/
+
+# tmp files of some redactors
+*.swp
+*.swo
+*~
+.DS_Store
+
+# building directory
+build/
