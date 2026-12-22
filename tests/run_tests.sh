@@ -33,4 +33,13 @@ if [ "$actual" != "$expected" ]; then
     exit 1
 fi
 
+
+actual=$(./hello --greet)
+expected="Hello, friend, have a nice day!"
+
+if [ "$actual" != "$expected" ]; then
+    echo "FAIL: expected '$expected', received '$actual'" >&2
+    exit 1
+fi
+
 echo "OK, all tests passed"
