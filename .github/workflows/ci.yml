@@ -1,0 +1,24 @@
+name: CI
+
+on:
+   push:
+     branches: [main]
+   pull_request:
+     branches: [main]
+
+permissions: 
+   contests: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        run: actions/checkout@v4
+
+      - name: Build project
+        run: make
+      
+      - name: Run tests
+        run: make test
