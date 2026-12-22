@@ -8,6 +8,10 @@ int main(int argc, char *argv[]) {
 		printf("hello %s\n", VERSION);
 		return 0;
 	}
+	else if (strcmp(argv[i], "--greet") == 0){
+		printf("Hello, friend, have a nice day!\n");
+		return 0;
+	}
     }
     puts(greet());
     return 0;
