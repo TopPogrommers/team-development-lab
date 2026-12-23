@@ -20,3 +20,7 @@ Current status: Basic greeting output and a `--version` argument have been imple
 ## Building
 ```sh
 make
+
+## Displaying help information (in development)
+
+In the next update, we plan to add a `--help` argument to display information on how to use the application.
