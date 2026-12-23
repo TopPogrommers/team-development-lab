@@ -17,7 +17,6 @@ Current status: Basic greeting output and a `--version` argument have been imple
 - `make`
 - A POSIX-compliant shell for running tests
 
-## Build
-
-```bash
+## Building
+```sh
 make
