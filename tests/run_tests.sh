@@ -42,4 +42,12 @@ if [ "$actual" != "$expected" ]; then
     exit 1
 fi
 
+actual=$(./hello --help)
+expected="$(printf '%s\n%s' '--version - shows the version' '--greet - give you a friendly greet')"
+
+if [ "$actual" != "$expected" ]; then
+    echo "FAIL: expected '$expected', received '$actual'" >&2
+    exit 1
+fi
+
 echo "OK, all tests passed"
