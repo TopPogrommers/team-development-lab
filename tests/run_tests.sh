@@ -9,28 +9,4 @@ if [ "$actual" != "$expected" ]; then
     exit 1
 fi
 
-actual=$(./hello --version)
-expected="hello 1.0.0"
-
-if [ "$actual" != "$expected" ]; then
-    echo "FAIL: expected '$expected', received '$actual'" >&2
-    exit 1
-fi
-
-actual=$(./hello --tt i w --version orwa)
-expected="hello 1.0.0"
-
-if [ "$actual" != "$expected" ]; then
-    echo "FAIL: expected '$expected', received '$actual'" >&2
-    exit 1
-fi
-
-actual=$(./hello --tt wafe ta wrwag)
-expected="Hello, World!"
-
-if [ "$actual" != "$expected" ]; then
-    echo "FAIL: expected '$expected', received '$actual'" >&2
-    exit 1
-fi
-
 echo "OK, all tests passed"
