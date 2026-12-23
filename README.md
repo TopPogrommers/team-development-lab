@@ -1,22 +1,23 @@
-# Hello World - C
+# Hello World in C
 
-Humble C - Project for team development with Git and GitHub.
+A humble C application for a laboratory assignment on coop development using Git and GitHub.
 
-## Goal
+## Purpose
 
-Project prints greeting to console. In further development we are planning to add some github workflow stuff.
+The project prints a greeting to the console, supports displaying the version, and includes automated tests. Build processes and quality checks are automated via GitHub Actions.
 
-## What we have already done
+## Current Status
 
-We have a very good greeting functional. Also we have realization of some flags (-- version, --greeeting)
+Application version: `1.0.0`  
+Current status: Basic greeting output and a `--version` argument have been implemented; tests have been added, and CI has been configured.
 
 ## Requirements
 
-- Compiler C (gcc, clang or other compatible with C11)
+- A C compiler (supporting C11: `gcc`, `clang`, or equivalent)
 - `make`
-- POSIX-compatible shell (`/bin/sh`) for running tests
+- A POSIX-compliant shell for running tests
 
-## Building
+## Build
 
 ```bash
 make
